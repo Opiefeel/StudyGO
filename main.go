@@ -1,130 +1,86 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+	"time"
+)
 
-func main() {
+// func main() {
 
-	// text := "Hello" // string
-	// score := 16     // integer
-	// drob := 0.5     // float
-	// bool := false   // boolean
+/*
+	number := 5
 
-	// delenie := score / 5 // целочисленное деление
-	// ostatok := score % 5 // остаток от деления
+	fmt.Println("До цикла")
 
-	// fmt.Println(text, score, drob, bool)
-	// text = text + " World" // конкатенация строк
-	// fmt.Println(text)
-	// fmt.Println(delenie)
-	// fmt.Println(ostatok)
+	for i := 1; i <= 10; i += 2 { // дано всегда 3 секции, что нужно заполнить:
 
-	// var number int                 // объявление переменной без инициализации в таком случае присваивается значение по умолчанию
-	// var floatNumber float64 = 3.14 // объявление с инициализацией
-	// fmt.Println(number)
-	// fmt.Println(floatNumber)
-	number := 10
+		// первая - объявление переменной
+		// i := 1
 
-	// number /= 5 // number = number + 5
+		// вторая - условие при котором цикл выполняется
+		// i <= 5
 
-	// text := "Hello"
-	// text += " World" // text = text + " World"
+		// третья - изменение от одной итерации к другой
+		// i++
+		var score int = 10
+		number++ // переменную не из цикла можем изменять
 
-	number++ // number = number + 1
-
-	// fmt.Println(text)
-
-	// fmt.Println(number)
-
-	/*
-			score := 50
-			if score == 12 {
-				fmt.Println("Дюжина")
-			} else if score == 50 {
-				fmt.Println("Пятихат")
-			} else if score == 21 {
-				fmt.Println("Очко")
-			} else {
-				fmt.Println("Ты ни попал ни в одну из группировок SAMP")
-			}
-
-
-		number := 12
-
-		ravno5 := number == 5
-		bolshe12 := number > 12
-
-		if ravno5 {
-			fmt.Println("Равно 5")
-		}
-		if bolshe12 {
-			fmt.Println("Больше 12")
-		}
-	*/
-
-	// var var1 int = 6
-	// // || - или && - и
-	// if var1 < 6 || var1 > 16 {
-	// 	fmt.Println("Ты попал в петушиную зону!")
-	// } else if var1 > 8 && var1 < 15 {
-	// 	fmt.Println("Ты попал в яблочко!")
-	// } else {
-	// 	fmt.Println("Ты ни попал ни в одну зону!")
-	// }
-
-	/*
-		sunny := true
-		weekend := true
-
-		if sunny && weekend {
-			fmt.Println("Я пойду гулять, сегодня и солнечно и выходной")
-		} else {
-			fmt.Println("Сейчас либо не солнечно, либо не выходной, поэтому гулять я сегодня не буду :(")
-		}
-	*/
-
-	// var computer bool
-	// var ice bool
-
-	// if computer || ice {
-	// 	fmt.Println("Я иду гулять")
-	// } else {
-	// 	fmt.Println("Я не пойду")
-	// }
-	// x == bool1 && bool2 || bool3 && bool4 // Сначала считаем что внутри операторов И (&&), а далее уже ИЛИ (||)
-
-	// bool5 == bool1 && bool2
-	// bool6 == bool3 && bool3
-
-	// x == bool5 || bool6
-
-	// score := 10
-
-	// if score >= 10 { // Меньше или равно
-	// 	fmt.Println("Всё супер")
-	// } else {
-	// 	fmt.Println("Число меньше 10")
-	// }
-
-	// score := 7
-
-	// if score != 7 { // Не равно
-	// 	fmt.Println("Ты выйгрыл!")
-	// } else {
-	// 	fmt.Println("Ты проиграл :(")
-	// }
-
-	// boolevo := !true // Логическое отрицание через !
-
-	// if boolevo {
-	// 	fmt.Println(boolevo)
-	// }
-	// fmt.Println(boolevo)
-
-	subscribed := false
-
-	if !subscribed { // Аналогично if subscribed == false {...}
-		fmt.Println("Вижу что ты не подписан, подпишись плез")
-	} else {
-		fmt.Println("Вижу подиска есть, всё круто!")
+		fmt.Println("Значение i:", i)
+		fmt.Println("Score:", score)
+		fmt.Println("Number:", number)
 	}
+
+	// i = 5 // Переменная видна только в теле цикла (область видимости переменной)
+
+	fmt.Println("После цикла")
+
+
+
+*/
+
+/*
+	fmt.Println("Начинаем!")
+	fmt.Println("")
+	score := 0
+
+	for i := 1; i <= 5; i++ {
+		fmt.Println("----------------------------")
+		fmt.Println("Трубка номер:", i)
+
+		if i%2 == 0 {
+			fmt.Print("А тут генерим вторую, красную трубу")
+			fmt.Println("")
+		} else {
+			fmt.Println("А тут генерим зеленую трубу (нечетные)")
+			fmt.Println("")
+		}
+
+		fmt.Println("Вы успешно пролетели через трубу номер:", i)
+		fmt.Println("")
+
+		score++
+	}
+	fmt.Println("Твой итоговый счёт:", score)
+*/
+
+// }
+
+// math/rand
+/*
+func main() {
+	fmt.Println("Рандомная цифра", rand.Intn(5))
+
+	// 0 1
+	if rand.Intn(2) == 1 {
+		fmt.Println("Я сгенерировал рандомно число 1")
+	} else {
+		fmt.Println("Я не попал в еденицу")
+	}
+*/
+func main() { // time example
+	for i := 1; i <= 5; i++ {
+		fmt.Println("Новая итерация i:", i)
+		time.Sleep(500 * time.Millisecond)
+	}
+
 }
