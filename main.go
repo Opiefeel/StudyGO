@@ -189,16 +189,16 @@ func main() { // time example
 // 	time.Sleep(500 * time.Millisecond)
 // }
 
-func main() {
-	// number1 := 12
-	// number2 := 10
-	// // summa(number1, number2)
-	// number_sum := summa(number1, number2)
-	// fmt.Println("Вывожу переменную что ретернул:", number_sum)
-	// greeting("")
-	sum := number + 3
-	fmt.Println(sum)
-}
+// func main() {
+// number1 := 12
+// number2 := 10
+// // summa(number1, number2)
+// number_sum := summa(number1, number2)
+// fmt.Println("Вывожу переменную что ретернул:", number_sum)
+// greeting("")
+// 	sum := number + 3
+// 	fmt.Println(sum)
+// }
 
 // func summa(x int, a int) int {
 // 	sum := x + a
@@ -216,3 +216,52 @@ var number int = 5 // глобальная переменная (вынесен�
 // 	}
 // 	fmt.Println("Привет уважаемый", s)
 // }
+
+// Структура данных stack (так работает defer, кладём вниз, а достаём сверху)
+/*
+func main() {
+	fmt.Println("Я main и я начался")
+
+	fmt.Println("")
+	defer func() {
+		fmt.Println("Я анонимная функция")
+	}()
+	defer func() {
+		fmt.Println("Я анонимная функция #2")
+	}()
+	fmt.Println("")
+	hello()
+}
+
+func hello()  {
+	defer func() {
+		fmt.Println("Я defer из hello")
+	}()
+	fmt.Println("Я hello и я начался #1")
+	fmt.Println("Я hello и я начался #2")
+	fmt.Println("Я hello и я начался #3")
+}
+*/
+
+func main() {
+	defer func() {
+		fmt.Println("Я main и я закончился")
+	}()
+	fmt.Println("Я main, я начался")
+	database()
+}
+func database() {
+	// создать подключение
+	boolean := true
+	if boolean {
+
+	} else {
+
+	}
+
+	for i := 1; i <= 5; i++ {
+		continue
+	}
+	defer func() { // закрыть подключение
+	}()
+}
